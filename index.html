@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/styles/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Landing page</title>
+</head>
+
+<body>
+    <header>
+        <nav id="navbar">
+            <img src="src/images/logo.png" alt="logo" id="nav-logo">
+            <ul id="nav-list">
+                <li class="nav-item active">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                Peça aqui
+            </button>
+            <button id="mobile-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile-menu">
+
+            <ul id="mobile-nav-list">
+                <li class="nav-item">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+                Peça aqui
+            </button>
+        </div>
+    </header>
+    <main id="content">
+        <section id="home">
+            <div class="shape"></div>
+            <div id="cta">
+                <h1 class="title">
+                    Sabores únicos, momentos
+                    <span>eternos</span>
+                </h1>
+                <p class="description">
+                    Nossa confeitaria une sofisticação e delicadeza em cada detalhe, trazendo sobremesas que encantam
+                    pela beleza e conquistam pelo sabor único. Cada criação é feita para transformar momentos em
+                    experiências inesquecíveis.
+                </p>
+                <div id="cta-buttons">
+                    <a href="#" class="btn-default">
+                        Ver cardápio
+                    </a>
+                    <a href="tel+5586995617352" id="phone-button" style="color: #1d1d1d;">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"> </i>
+                        </button>
+                        (86) 99561-7352
+                    </a>
+                </div>
+                <div class="social-media-buttons">
+                    <a href="https://wa.me/5586995617352?text=Ol%C3%A1%2C%20Gostaria%20de%20fazer%20um%20pedido">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a
+                        href="https://www.instagram.com/maisabeatrizoficial_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div id="banner">
+                <img src="src/images/banner.png" alt="banner">
+            </div>
+
+        </section>
+        <section id="menu">
+            <h2 class="section-title">Cárdapio</h2>
+            <h3 class="section-subtitle">Receitas especiais</h3>
+            <div id="dishes">
+
+                <div class="dish">
+                    <img src="src/images/bolo1.png" alt="bolo1" class="dish-heart">
+                    <h3 class="dish-title">Bolo de chocolate branco</h3>
+                    <span class="dish-description">Fofinho, molhadinho, chocolate intenso, cobertura cremosa
+                        irresistível.</span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(50+)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$80,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="dish">
+                    <img src="src/images/bolo2.png" alt="bolo2" class="dish-heart">
+                    <h3 class="dish-title">Bolo de chocolate</h3>
+                    <span class="dish-description">Colorido, recheado, festivo, decorado, sabor marcante, alegria
+                        garantida.</span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(80+)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$85,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="dish">
+                    <img src="src/images/bolo3.png" alt="bolo3" class="dish-heart" style="width: 190px;">
+                    <h3 class="dish-title">Bolo de aniversário</h3>
+                    <span class="dish-description">Leve, macio, creme suave, morangos frescos, sabor delicado.</span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(120+)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$100,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="dish">
+                    <img src="src/images/bolo4.png" alt="bolo4" class="dish-heart" style="width: 210px;">
+                    <h3 class="dish-title">Bolo de creme</h3>
+                    <span class="dish-description">Fofinho, delicioso, cobertura cremosa, chocolate intenso, prazer
+                        absoluto.</span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(50+)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$70,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+        </section>
+
+        <section id="testimonials">
+            <img src="src/images/cheff.png" alt="chef" id="testimonial-cheff">
+            <div id="testimonials-content">
+                <h2 class="section-title">Depoimentos</h2>
+                <h3 class="section-subtitle">O que os clientes falam sobre nós</h3>
+                <div id="feedbacks">
+
+                    <div class="feedback">
+                        <img src="src/images/avatar1.webp" class="feedback-avatar">
+                        <div class="feedback-content">
+                            <p>Billie Eilish
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Os doces daqui são como música: intensos, delicados e únicos. Nunca provei nada igual!"
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="feedback">
+                        <img src="src/images/avatar2.jpeg" class="feedback-avatar">
+                        <div class="feedback-content">
+                            <p>Slash
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Esses doces têm a mesma energia de um solo de guitarra: intensos, marcantes e viciantes."
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="src/images/wave.svg" alt="wave">
+        <div id="footer-items">
+            <span id="copyright">
+                &copy 2025 Markus Carvalho. Todos os direitos reservados.
+            </span>
+              <div class="social-media-buttons">
+                    <a href="https://wa.me/5586995617352?text=Ol%C3%A1%2C%20Gostaria%20de%20fazer%20um%20pedido">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a
+                        href="https://www.instagram.com/maisabeatrizoficial_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+
+        
+        </div>
+    </footer>
+    <script src="src/script/script.js"></script>
+</body>
+
+</html>
